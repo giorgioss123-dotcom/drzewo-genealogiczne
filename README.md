@@ -1,6 +1,6 @@
 # Drzewo rodziny
 
-Rodziny Jakubiec, Czarnynoga, Bula, Blacha i Miś z Tychów, Bojszów i Bierunia Nowego. Cała strona jest w pliku `index.html`.
+Rodziny Jakubiec, Czarnynoga, Bula, Blacha i Miś z Tychów, Bojszów i Bierunia Nowego. Strona składa się z kilku plików:
 
 - `index.html` – teksty działów (służba, zdjęcia, pytania, imiennicy)
 - `dane.js` – dane drzewa: `Z` źródła, `DOK` podpisy zdjęć, `IMG` rozmiary zdjęć, `OS` osoby, `RO` rodzice i dzieci, `MZ` małżonkowie, `ZA` zadania, `POR` lista osób
